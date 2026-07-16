@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=100000&color=8273DD&center=true&vCenter=true&width=700&lines=whoami+%3D%3E+prakhar0x01;" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=100000&color=8273DD&center=true&vCenter=true&width=700&lines=alias+%3D%3E+prakhar0x01;" alt="Typing SVG" />
 
 </div>
 
